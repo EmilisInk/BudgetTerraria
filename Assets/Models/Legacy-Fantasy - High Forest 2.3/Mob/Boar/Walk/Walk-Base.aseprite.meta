@@ -8,7 +8,6 @@ ScriptedImporter:
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 11500000, guid: 62a9f0aa5b59740cfbadc7e5f9823bb0, type: 3}
-  importerVersion: 2
   textureImporterSettings:
     alphaSource: 1
     mipMapMode: 0
@@ -122,7 +121,7 @@ ScriptedImporter:
     tessellationDetail: 0
     uvTransform: {x: 0, y: 0}
   animatedSpriteImportData:
-  - name: Frame_0
+  - name: Walk-Base_Frame_0
     originalName: 
     pivot: {x: 0.53658533, y: 0}
     alignment: 9
@@ -133,7 +132,7 @@ ScriptedImporter:
       y: 39
       width: 41
       height: 27
-    spriteID: 7ded821ceed1dfd4cafab31650369c96
+    spriteID: 4c92cf3c1c36c04468a2cefd32a61dc5
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -142,7 +141,7 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 4, y: 39}
-  - name: Frame_1
+  - name: Walk-Base_Frame_1
     originalName: 
     pivot: {x: 0.54761904, y: 0}
     alignment: 9
@@ -153,7 +152,7 @@ ScriptedImporter:
       y: 39
       width: 42
       height: 26
-    spriteID: e822cd780b81c0648b2b33f7b5d02a72
+    spriteID: 0b0a4d296a8ace74682bc8f3b60b4289
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -162,7 +161,7 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 53, y: 39}
-  - name: Frame_2
+  - name: Walk-Base_Frame_2
     originalName: 
     pivot: {x: 0.55813956, y: 0}
     alignment: 9
@@ -173,7 +172,7 @@ ScriptedImporter:
       y: 4
       width: 43
       height: 27
-    spriteID: 5ba8897be57fe034b88ad06ff2f3aa78
+    spriteID: 525aa097c30c53d4d895b3582651c130
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -182,7 +181,7 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 4, y: 4}
-  - name: Frame_3
+  - name: Walk-Base_Frame_3
     originalName: 
     pivot: {x: 0.54761904, y: 0}
     alignment: 9
@@ -193,7 +192,7 @@ ScriptedImporter:
       y: 4
       width: 42
       height: 27
-    spriteID: 5e2b5740e07204649a452ddd26565ba7
+    spriteID: bdda138ce6d0f904185c1057f3753f9a
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -202,7 +201,7 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 55, y: 4}
-  - name: Frame_4
+  - name: Walk-Base_Frame_4
     originalName: 
     pivot: {x: 0.5, y: 0}
     alignment: 9
@@ -213,7 +212,7 @@ ScriptedImporter:
       y: 74
       width: 38
       height: 26
-    spriteID: 8d62798562c08c843b6db1db8e90d4fb
+    spriteID: ade947a799da83448a3a785215dd40f9
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -222,7 +221,7 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 50, y: 74}
-  - name: Frame_5
+  - name: Walk-Base_Frame_5
     originalName: 
     pivot: {x: 0.5, y: 0}
     alignment: 9
@@ -233,7 +232,7 @@ ScriptedImporter:
       y: 74
       width: 38
       height: 27
-    spriteID: 2c73e7d2c92aa7e4d9213ad9624149c6
+    spriteID: e2eb0d930a226de4f9ccf20b047ae743
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -245,18 +244,13 @@ ScriptedImporter:
   spriteSheetImportData: []
   asepriteLayers:
   - layerIndex: 0
-    uuid:
-      value0: 1327070893
-      value1: 0
-      value2: 0
-      value3: 0
-    guid: 0
+    guid: -1433832887
     name: Walk-Base
     layerFlags: 0
     layerType: 0
     blendMode: 0
     cells:
-    - name: Frame_0
+    - name: Walk-Base_Frame_0
       frameIndex: 0
       additiveSortOrder: 0
       cellRect:
@@ -264,8 +258,8 @@ ScriptedImporter:
         y: 0
         width: 41
         height: 27
-      spriteId: 7ded821ceed1dfd4cafab31650369c96
-    - name: Frame_1
+      spriteId: 4c92cf3c1c36c04468a2cefd32a61dc5
+    - name: Walk-Base_Frame_1
       frameIndex: 1
       additiveSortOrder: 0
       cellRect:
@@ -273,8 +267,8 @@ ScriptedImporter:
         y: 0
         width: 42
         height: 26
-      spriteId: e822cd780b81c0648b2b33f7b5d02a72
-    - name: Frame_2
+      spriteId: 0b0a4d296a8ace74682bc8f3b60b4289
+    - name: Walk-Base_Frame_2
       frameIndex: 2
       additiveSortOrder: 0
       cellRect:
@@ -282,8 +276,8 @@ ScriptedImporter:
         y: 0
         width: 43
         height: 27
-      spriteId: 5ba8897be57fe034b88ad06ff2f3aa78
-    - name: Frame_3
+      spriteId: 525aa097c30c53d4d895b3582651c130
+    - name: Walk-Base_Frame_3
       frameIndex: 3
       additiveSortOrder: 0
       cellRect:
@@ -291,8 +285,8 @@ ScriptedImporter:
         y: 0
         width: 42
         height: 27
-      spriteId: 5e2b5740e07204649a452ddd26565ba7
-    - name: Frame_4
+      spriteId: bdda138ce6d0f904185c1057f3753f9a
+    - name: Walk-Base_Frame_4
       frameIndex: 4
       additiveSortOrder: 0
       cellRect:
@@ -300,8 +294,8 @@ ScriptedImporter:
         y: 0
         width: 38
         height: 26
-      spriteId: 8d62798562c08c843b6db1db8e90d4fb
-    - name: Frame_5
+      spriteId: ade947a799da83448a3a785215dd40f9
+    - name: Walk-Base_Frame_5
       frameIndex: 5
       additiveSortOrder: 0
       cellRect:
@@ -309,7 +303,7 @@ ScriptedImporter:
         y: 0
         width: 38
         height: 27
-      spriteId: 2c73e7d2c92aa7e4d9213ad9624149c6
+      spriteId: e2eb0d930a226de4f9ccf20b047ae743
     linkedCells: []
     parentIndex: -1
   platformSettings:
@@ -329,4 +323,3 @@ ScriptedImporter:
   secondarySpriteTextures: []
   spritePackingTag: 
   canvasSize: {x: 48, y: 32}
-  previousTextureSize: {x: 128, y: 128}

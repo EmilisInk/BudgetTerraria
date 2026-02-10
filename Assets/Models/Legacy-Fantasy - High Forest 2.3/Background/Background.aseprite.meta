@@ -8,7 +8,6 @@ ScriptedImporter:
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 11500000, guid: 62a9f0aa5b59740cfbadc7e5f9823bb0, type: 3}
-  importerVersion: 2
   textureImporterSettings:
     alphaSource: 1
     mipMapMode: 0
@@ -133,7 +132,7 @@ ScriptedImporter:
       y: 4
       width: 336
       height: 192
-    spriteID: dfb2be71374597c4396c4ab9e4dc3a37
+    spriteID: aff8da4c1bfc3694b9b33f0fb0b33cff
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -145,12 +144,7 @@ ScriptedImporter:
   spriteSheetImportData: []
   asepriteLayers:
   - layerIndex: 0
-    uuid:
-      value0: 332801758
-      value1: 0
-      value2: 0
-      value3: 0
-    guid: 0
+    guid: -1021688250
     name: Background
     layerFlags: 0
     layerType: 0
@@ -164,7 +158,7 @@ ScriptedImporter:
         y: 0
         width: 336
         height: 192
-      spriteId: dfb2be71374597c4396c4ab9e4dc3a37
+      spriteId: aff8da4c1bfc3694b9b33f0fb0b33cff
     linkedCells: []
     parentIndex: -1
   platformSettings:
@@ -184,4 +178,3 @@ ScriptedImporter:
   secondarySpriteTextures: []
   spritePackingTag: 
   canvasSize: {x: 336, y: 192}
-  previousTextureSize: {x: 512, y: 256}

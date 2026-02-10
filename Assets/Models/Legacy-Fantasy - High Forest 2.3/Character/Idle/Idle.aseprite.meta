@@ -8,7 +8,6 @@ ScriptedImporter:
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 11500000, guid: 62a9f0aa5b59740cfbadc7e5f9823bb0, type: 3}
-  importerVersion: 2
   textureImporterSettings:
     alphaSource: 1
     mipMapMode: 0
@@ -122,7 +121,7 @@ ScriptedImporter:
     tessellationDetail: 0
     uvTransform: {x: 0, y: 0}
   animatedSpriteImportData:
-  - name: Frame_0
+  - name: Idle_Frame_0
     originalName: 
     pivot: {x: 0.31428573, y: -0.33333334}
     alignment: 9
@@ -133,7 +132,7 @@ ScriptedImporter:
       y: 4
       width: 35
       height: 48
-    spriteID: 7c6798ddfcf38ff448f2191b4f7fdca5
+    spriteID: cf1f52832c928fe409ffb6fa23f5cbc2
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -142,7 +141,7 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 47, y: 4}
-  - name: Frame_1
+  - name: Idle_Frame_1
     originalName: 
     pivot: {x: 0.31428573, y: -0.33333334}
     alignment: 9
@@ -153,7 +152,7 @@ ScriptedImporter:
       y: 61
       width: 35
       height: 48
-    spriteID: 6fb6d11ade44bcd48a5f2575b701f4a5
+    spriteID: f53d4dbeee67d6e46aec44fb0fb05382
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -162,7 +161,7 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 4, y: 61}
-  - name: Frame_2
+  - name: Idle_Frame_2
     originalName: 
     pivot: {x: 0.31428573, y: -0.32653064}
     alignment: 9
@@ -173,7 +172,7 @@ ScriptedImporter:
       y: 4
       width: 35
       height: 49
-    spriteID: 0efb82bcb1d871844af4464361e9311b
+    spriteID: 3213244267f6eee4e928c4925e5e0b4d
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -182,7 +181,7 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 4, y: 4}
-  - name: Frame_3
+  - name: Idle_Frame_3
     originalName: 
     pivot: {x: 0.31428573, y: -0.33333334}
     alignment: 9
@@ -193,7 +192,7 @@ ScriptedImporter:
       y: 61
       width: 35
       height: 48
-    spriteID: 57e08f1454e1a864f84c2b8181f854ea
+    spriteID: 37de61707b1d80a4086db84f60902b07
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -205,18 +204,13 @@ ScriptedImporter:
   spriteSheetImportData: []
   asepriteLayers:
   - layerIndex: 0
-    uuid:
-      value0: 1266177044
-      value1: 0
-      value2: 0
-      value3: 0
-    guid: 0
+    guid: 161112836
     name: Idle
     layerFlags: 0
     layerType: 0
     blendMode: 0
     cells:
-    - name: Frame_0
+    - name: Idle_Frame_0
       frameIndex: 0
       additiveSortOrder: 0
       cellRect:
@@ -224,8 +218,8 @@ ScriptedImporter:
         y: 16
         width: 35
         height: 48
-      spriteId: 7c6798ddfcf38ff448f2191b4f7fdca5
-    - name: Frame_1
+      spriteId: cf1f52832c928fe409ffb6fa23f5cbc2
+    - name: Idle_Frame_1
       frameIndex: 1
       additiveSortOrder: 0
       cellRect:
@@ -233,8 +227,8 @@ ScriptedImporter:
         y: 16
         width: 35
         height: 48
-      spriteId: 6fb6d11ade44bcd48a5f2575b701f4a5
-    - name: Frame_2
+      spriteId: f53d4dbeee67d6e46aec44fb0fb05382
+    - name: Idle_Frame_2
       frameIndex: 2
       additiveSortOrder: 0
       cellRect:
@@ -242,8 +236,8 @@ ScriptedImporter:
         y: 16
         width: 35
         height: 49
-      spriteId: 0efb82bcb1d871844af4464361e9311b
-    - name: Frame_3
+      spriteId: 3213244267f6eee4e928c4925e5e0b4d
+    - name: Idle_Frame_3
       frameIndex: 3
       additiveSortOrder: 0
       cellRect:
@@ -251,7 +245,7 @@ ScriptedImporter:
         y: 16
         width: 35
         height: 48
-      spriteId: 57e08f1454e1a864f84c2b8181f854ea
+      spriteId: 37de61707b1d80a4086db84f60902b07
     linkedCells: []
     parentIndex: -1
   platformSettings:
@@ -271,4 +265,3 @@ ScriptedImporter:
   secondarySpriteTextures: []
   spritePackingTag: 
   canvasSize: {x: 64, y: 80}
-  previousTextureSize: {x: 128, y: 128}

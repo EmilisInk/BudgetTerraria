@@ -8,7 +8,6 @@ ScriptedImporter:
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 11500000, guid: 62a9f0aa5b59740cfbadc7e5f9823bb0, type: 3}
-  importerVersion: 2
   textureImporterSettings:
     alphaSource: 1
     mipMapMode: 0
@@ -122,7 +121,7 @@ ScriptedImporter:
     tessellationDetail: 0
     uvTransform: {x: 0, y: 0}
   animatedSpriteImportData:
-  - name: Frame_0
+  - name: Attack_Frame_0
     originalName: 
     pivot: {x: 0.33333334, y: -0.5757576}
     alignment: 9
@@ -133,7 +132,7 @@ ScriptedImporter:
       y: 53
       width: 33
       height: 33
-    spriteID: 4c8ed285c2ba1ff4b877885354f8073b
+    spriteID: 4cfc73100356495468a7da6a6ef9e029
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -142,7 +141,7 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 46, y: 53}
-  - name: Frame_1
+  - name: Attack_Frame_1
     originalName: 
     pivot: {x: 0.2647059, y: -0.45945948}
     alignment: 9
@@ -153,7 +152,7 @@ ScriptedImporter:
       y: 53
       width: 34
       height: 37
-    spriteID: d55e33d338192f2419bb2cf2ab9ea343
+    spriteID: 724111ad8dbf61b4b80881854c94ea58
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -162,7 +161,7 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 4, y: 53}
-  - name: Frame_2
+  - name: Attack_Frame_2
     originalName: 
     pivot: {x: 0.2702703, y: -0.4473684}
     alignment: 9
@@ -173,7 +172,7 @@ ScriptedImporter:
       y: 4
       width: 37
       height: 38
-    spriteID: 275efb237897ddd47a52e7ebceb8e126
+    spriteID: 174390026c737a049920bd982ff9a183
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -182,7 +181,7 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 53, y: 4}
-  - name: Frame_3
+  - name: Attack_Frame_3
     originalName: 
     pivot: {x: 0.26829267, y: -0.4390244}
     alignment: 9
@@ -193,7 +192,7 @@ ScriptedImporter:
       y: 4
       width: 41
       height: 41
-    spriteID: e6decfe33cf6da144a0030d93c737702
+    spriteID: b14a39579362d7944ae199b5e4e0a468
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -205,18 +204,13 @@ ScriptedImporter:
   spriteSheetImportData: []
   asepriteLayers:
   - layerIndex: 0
-    uuid:
-      value0: 4151092602
-      value1: 0
-      value2: 0
-      value3: 0
-    guid: 0
+    guid: -1283678670
     name: Attack
     layerFlags: 0
     layerType: 0
     blendMode: 0
     cells:
-    - name: Frame_0
+    - name: Attack_Frame_0
       frameIndex: 0
       additiveSortOrder: 0
       cellRect:
@@ -224,8 +218,8 @@ ScriptedImporter:
         y: 19
         width: 33
         height: 33
-      spriteId: 4c8ed285c2ba1ff4b877885354f8073b
-    - name: Frame_1
+      spriteId: 4cfc73100356495468a7da6a6ef9e029
+    - name: Attack_Frame_1
       frameIndex: 1
       additiveSortOrder: 0
       cellRect:
@@ -233,8 +227,8 @@ ScriptedImporter:
         y: 17
         width: 34
         height: 37
-      spriteId: d55e33d338192f2419bb2cf2ab9ea343
-    - name: Frame_2
+      spriteId: 724111ad8dbf61b4b80881854c94ea58
+    - name: Attack_Frame_2
       frameIndex: 2
       additiveSortOrder: 0
       cellRect:
@@ -242,8 +236,8 @@ ScriptedImporter:
         y: 17
         width: 37
         height: 38
-      spriteId: 275efb237897ddd47a52e7ebceb8e126
-    - name: Frame_3
+      spriteId: 174390026c737a049920bd982ff9a183
+    - name: Attack_Frame_3
       frameIndex: 3
       additiveSortOrder: 0
       cellRect:
@@ -251,7 +245,7 @@ ScriptedImporter:
         y: 18
         width: 41
         height: 41
-      spriteId: e6decfe33cf6da144a0030d93c737702
+      spriteId: b14a39579362d7944ae199b5e4e0a468
     linkedCells: []
     parentIndex: -1
   platformSettings:
@@ -271,4 +265,3 @@ ScriptedImporter:
   secondarySpriteTextures: []
   spritePackingTag: 
   canvasSize: {x: 64, y: 64}
-  previousTextureSize: {x: 128, y: 128}

@@ -8,7 +8,6 @@ ScriptedImporter:
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 11500000, guid: 62a9f0aa5b59740cfbadc7e5f9823bb0, type: 3}
-  importerVersion: 2
   textureImporterSettings:
     alphaSource: 1
     mipMapMode: 0
@@ -133,7 +132,7 @@ ScriptedImporter:
       y: 4
       width: 1319
       height: 1200
-    spriteID: c6ef46bc28c8f504ea2406bc1cf3ee92
+    spriteID: da5ef8313286a11479259a65553192d0
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -145,12 +144,7 @@ ScriptedImporter:
   spriteSheetImportData: []
   asepriteLayers:
   - layerIndex: 0
-    uuid:
-      value0: 1430664895
-      value1: 0
-      value2: 0
-      value3: 0
-    guid: 0
+    guid: 1038280243
     name: Dark-Tree
     layerFlags: 0
     layerType: 0
@@ -164,7 +158,7 @@ ScriptedImporter:
         y: 0
         width: 1319
         height: 1200
-      spriteId: c6ef46bc28c8f504ea2406bc1cf3ee92
+      spriteId: da5ef8313286a11479259a65553192d0
     linkedCells: []
     parentIndex: -1
   platformSettings:
@@ -184,4 +178,3 @@ ScriptedImporter:
   secondarySpriteTextures: []
   spritePackingTag: 
   canvasSize: {x: 1344, y: 1200}
-  previousTextureSize: {x: 2048, y: 2048}

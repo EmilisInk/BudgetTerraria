@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.Tilemaps;
 using Unity.Mathematics;
 using Random = UnityEngine.Random;
+using System.Collections.Generic;
 
 public class Generator : MonoBehaviour
 {
@@ -18,9 +19,12 @@ public class Generator : MonoBehaviour
 
     [Header("Tilemap Settings")]
     public Tilemap tilemap;
+    public Tilemap backgroudTilemap;
     public TileBase grassTile;
-    public TileBase dirtTile;
-    public TileBase stoneTile;
+    public List<TileBase> dirtTile;
+    public List<TileBase> stoneTile;
+    public TileBase stoneCaveTile;
+    public TileBase dirtCaveTile;
 
     public int seed = 0;
 
@@ -40,9 +44,19 @@ public class Generator : MonoBehaviour
 
             var height = surfaceHeight + Mathf.RoundToInt(heightNoise * hillSize);
 
-            
-
-            for(int y = 0; y < worldHeight; y++)
+            for(int y = 0; y < height; y++)
+            {
+                if (y > height - Random.Range(7, 15))
+                {
+                    backgroudTilemap.SetTile(new Vector3Int(x, y, 0), dirtCaveTile);
+                }
+                else
+                {
+                    backgroudTilemap.SetTile(new Vector3Int(x, y, 0), stoneCaveTile);
+                }
+            }
+            var dirtLimit = Random.Range(7, 15);
+            for (int y = 0; y < worldHeight; y++)
             {
                 if (y > height) continue;
 
@@ -57,13 +71,15 @@ public class Generator : MonoBehaviour
                     continue;
                 }
 
-                if (y > height - Random.Range(7, 15))
+                if (y > height - dirtLimit)
                 {
-                    tilemap.SetTile(new Vector3Int(x, y, 0), dirtTile);
+                    var t = dirtTile[Random.Range(0, dirtTile.Count)];
+                    tilemap.SetTile(new Vector3Int(x, y, 0), t);
                 }
                 else
                 {
-                    tilemap.SetTile(new Vector3Int(x, y, 0), stoneTile);
+                    var t = stoneTile[Random.Range(0, stoneTile.Count)];
+                    tilemap.SetTile(new Vector3Int(x, y, 0), t);
                 }
             }
 

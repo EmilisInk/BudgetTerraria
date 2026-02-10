@@ -8,7 +8,6 @@ ScriptedImporter:
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 11500000, guid: 62a9f0aa5b59740cfbadc7e5f9823bb0, type: 3}
-  importerVersion: 2
   textureImporterSettings:
     alphaSource: 1
     mipMapMode: 0
@@ -122,7 +121,7 @@ ScriptedImporter:
     tessellationDetail: 0
     uvTransform: {x: 0, y: 0}
   animatedSpriteImportData:
-  - name: Frame_0
+  - name: Jump-Start_Frame_0
     originalName: 
     pivot: {x: 0.5714286, y: 0}
     alignment: 9
@@ -133,7 +132,7 @@ ScriptedImporter:
       y: 4
       width: 35
       height: 34
-    spriteID: d857dd960f516e64686cd2765e28ca63
+    spriteID: 0a06f6ccaf0755d4b9e6fc6749751816
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -142,7 +141,7 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 88, y: 4}
-  - name: Frame_1
+  - name: Jump-Start_Frame_1
     originalName: 
     pivot: {x: 0.6, y: 0}
     alignment: 9
@@ -153,7 +152,7 @@ ScriptedImporter:
       y: 4
       width: 35
       height: 40
-    spriteID: 79e00d4eb4e5d414292cb15a4f51b6be
+    spriteID: 03b0fed92fa67ff40840a0ddfedd6bc4
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -162,7 +161,7 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 45, y: 4}
-  - name: Frame_2
+  - name: Jump-Start_Frame_2
     originalName: 
     pivot: {x: 0.86956525, y: -0.01754386}
     alignment: 9
@@ -173,7 +172,7 @@ ScriptedImporter:
       y: 52
       width: 23
       height: 57
-    spriteID: 428f6f86779f9324f8b67771d36ca55a
+    spriteID: 99cb84ce6162b3e48b67d51787b82e7a
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -182,7 +181,7 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 45, y: 52}
-  - name: Frame_3
+  - name: Jump-Start_Frame_3
     originalName: 
     pivot: {x: 0.8181819, y: -0.033898305}
     alignment: 9
@@ -193,7 +192,7 @@ ScriptedImporter:
       y: 4
       width: 33
       height: 59
-    spriteID: 852c37ff7700abc4695b9c61985eef6d
+    spriteID: 9b5c5b9370f1738448d27e22a6b39021
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -205,18 +204,13 @@ ScriptedImporter:
   spriteSheetImportData: []
   asepriteLayers:
   - layerIndex: 0
-    uuid:
-      value0: 3014404519
-      value1: 0
-      value2: 0
-      value3: 0
-    guid: 0
+    guid: -1577281541
     name: Jump-Start
     layerFlags: 0
     layerType: 0
     blendMode: 0
     cells:
-    - name: Frame_0
+    - name: Jump-Start_Frame_0
       frameIndex: 0
       additiveSortOrder: 0
       cellRect:
@@ -224,8 +218,8 @@ ScriptedImporter:
         y: 0
         width: 35
         height: 34
-      spriteId: d857dd960f516e64686cd2765e28ca63
-    - name: Frame_1
+      spriteId: 0a06f6ccaf0755d4b9e6fc6749751816
+    - name: Jump-Start_Frame_1
       frameIndex: 1
       additiveSortOrder: 0
       cellRect:
@@ -233,8 +227,8 @@ ScriptedImporter:
         y: 0
         width: 35
         height: 40
-      spriteId: 79e00d4eb4e5d414292cb15a4f51b6be
-    - name: Frame_2
+      spriteId: 03b0fed92fa67ff40840a0ddfedd6bc4
+    - name: Jump-Start_Frame_2
       frameIndex: 2
       additiveSortOrder: 0
       cellRect:
@@ -242,8 +236,8 @@ ScriptedImporter:
         y: 1
         width: 23
         height: 57
-      spriteId: 428f6f86779f9324f8b67771d36ca55a
-    - name: Frame_3
+      spriteId: 99cb84ce6162b3e48b67d51787b82e7a
+    - name: Jump-Start_Frame_3
       frameIndex: 3
       additiveSortOrder: 0
       cellRect:
@@ -251,7 +245,7 @@ ScriptedImporter:
         y: 2
         width: 33
         height: 59
-      spriteId: 852c37ff7700abc4695b9c61985eef6d
+      spriteId: 9b5c5b9370f1738448d27e22a6b39021
     linkedCells: []
     parentIndex: -1
   platformSettings:
@@ -271,4 +265,3 @@ ScriptedImporter:
   secondarySpriteTextures: []
   spritePackingTag: 
   canvasSize: {x: 64, y: 64}
-  previousTextureSize: {x: 128, y: 128}

@@ -8,7 +8,6 @@ ScriptedImporter:
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 11500000, guid: 62a9f0aa5b59740cfbadc7e5f9823bb0, type: 3}
-  importerVersion: 2
   textureImporterSettings:
     alphaSource: 1
     mipMapMode: 0
@@ -122,7 +121,7 @@ ScriptedImporter:
     tessellationDetail: 0
     uvTransform: {x: 0, y: 0}
   animatedSpriteImportData:
-  - name: Frame_0
+  - name: Fly_Frame_0
     originalName: 
     pivot: {x: 0.55, y: -0.475}
     alignment: 9
@@ -133,7 +132,7 @@ ScriptedImporter:
       y: 4
       width: 20
       height: 40
-    spriteID: cc4c43cceb5cbd9489303920f7847b33
+    spriteID: cfbfbf3ff55e5f6458197cc563e4260b
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -142,7 +141,7 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 48, y: 4}
-  - name: Frame_1
+  - name: Fly_Frame_1
     originalName: 
     pivot: {x: 0.31428573, y: -0.71428573}
     alignment: 9
@@ -153,7 +152,7 @@ ScriptedImporter:
       y: 49
       width: 35
       height: 28
-    spriteID: b3b9f3f07104f3a44b359226d8c7bcb7
+    spriteID: be4ac717c92ca164d97b8a84f392df6b
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -162,7 +161,7 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 4, y: 49}
-  - name: Frame_2
+  - name: Fly_Frame_2
     originalName: 
     pivot: {x: 0.4137931, y: -0.95238096}
     alignment: 9
@@ -173,7 +172,7 @@ ScriptedImporter:
       y: 85
       width: 29
       height: 21
-    spriteID: 85013155459b1794bb8ffd46ac9c9654
+    spriteID: 13092235ecc007948b6848ad2f22391c
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -182,7 +181,7 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 4, y: 85}
-  - name: Frame_3
+  - name: Fly_Frame_3
     originalName: 
     pivot: {x: 0.30555555, y: -0.5405406}
     alignment: 9
@@ -193,7 +192,7 @@ ScriptedImporter:
       y: 4
       width: 36
       height: 37
-    spriteID: 1562ca0cbff8fd446a0af023276fbfcf
+    spriteID: 2a4a6acf9a131204b952ee1c71eee444
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -205,18 +204,13 @@ ScriptedImporter:
   spriteSheetImportData: []
   asepriteLayers:
   - layerIndex: 0
-    uuid:
-      value0: 4231482759
-      value1: 0
-      value2: 0
-      value3: 0
-    guid: 0
+    guid: 566442587
     name: Fly
     layerFlags: 0
     layerType: 0
     blendMode: 0
     cells:
-    - name: Frame_0
+    - name: Fly_Frame_0
       frameIndex: 0
       additiveSortOrder: 0
       cellRect:
@@ -224,8 +218,8 @@ ScriptedImporter:
         y: 19
         width: 20
         height: 40
-      spriteId: cc4c43cceb5cbd9489303920f7847b33
-    - name: Frame_1
+      spriteId: cfbfbf3ff55e5f6458197cc563e4260b
+    - name: Fly_Frame_1
       frameIndex: 1
       additiveSortOrder: 0
       cellRect:
@@ -233,8 +227,8 @@ ScriptedImporter:
         y: 20
         width: 35
         height: 28
-      spriteId: b3b9f3f07104f3a44b359226d8c7bcb7
-    - name: Frame_2
+      spriteId: be4ac717c92ca164d97b8a84f392df6b
+    - name: Fly_Frame_2
       frameIndex: 2
       additiveSortOrder: 0
       cellRect:
@@ -242,8 +236,8 @@ ScriptedImporter:
         y: 20
         width: 29
         height: 21
-      spriteId: 85013155459b1794bb8ffd46ac9c9654
-    - name: Frame_3
+      spriteId: 13092235ecc007948b6848ad2f22391c
+    - name: Fly_Frame_3
       frameIndex: 3
       additiveSortOrder: 0
       cellRect:
@@ -251,7 +245,7 @@ ScriptedImporter:
         y: 20
         width: 36
         height: 37
-      spriteId: 1562ca0cbff8fd446a0af023276fbfcf
+      spriteId: 2a4a6acf9a131204b952ee1c71eee444
     linkedCells: []
     parentIndex: -1
   platformSettings:
@@ -271,4 +265,3 @@ ScriptedImporter:
   secondarySpriteTextures: []
   spritePackingTag: 
   canvasSize: {x: 64, y: 64}
-  previousTextureSize: {x: 128, y: 128}
